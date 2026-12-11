@@ -7,7 +7,7 @@
 I am _Noble Singh_. I am a Computer Engineering graduate with a Bachelor of Technology from _Guru Nanak Dev University (GNDU), Amritsar_ (CGPA: **9.20 / 10.00**, **3rd Rank** in University). I am an experienced developer and data enthusiast skilled in **Python, C++, Java, SQL, ASP.NET, Machine Learning, Data Science & Analytics, and Front-End Web Development**. My activities are much beyond my stream of education. ⚡ I am actively involved in **public speaking, leadership talks, and community & organizational work** across premier institutions and veteran associations.
 
 ### 😄 Pronouns
-He/Him
+She/her
 
 ### 🌱 What do I do and What have I done?
 
