@@ -20,6 +20,32 @@ He/Him
 - 🚀 **Internshala Student Partner** — Represented Internshala at **GNDU, Amritsar**, driving student outreach for internships and skill-building programs.
 - 📜 **Certifications & Credentials** — Machine Learning Specialisation (DeepLearning.AI), Generative AI for Beginners (Udemy), The Ultimate SQL Bootcamp (Udemy), Complete Introduction to Microsoft Power BI (Udemy), Programming in C++ (VMM), and **IELTS Academic Overall Band 7.5 (CEFR C1)**.
 
+### 📌 Featured & Pinned Projects
+
+- 📈 **[StockPulse-Prophet](https://github.com/NobleSingh/StockPulse-Prophet)** — Real-time stock price forecasting web application built with Python, Flask, and Facebook Prophet time-series modeling.
+- 🛍️ **[ShopCraft-Storefront](https://github.com/NobleSingh/ShopCraft-Storefront)** — Responsive multi-page e-commerce storefront built with HTML5, CSS3, and vanilla JavaScript.
+- 📚 **[PageVault-Library](https://github.com/NobleSingh/PageVault-Library)** — Self-hosted digital book library, reader, and metadata manager built with Spring Boot, Angular, and Docker.
+- 🧬 **[ClinNutri-AI](https://github.com/NobleSingh/ClinNutri-AI)** — AI-powered vitamin deficiency predictor and personalized diet recommendation app built with Scikit-learn, Streamlit, and Google Gemini.
+- 📄 **[ResumeIQ-NLP](https://github.com/NobleSingh/ResumeIQ-NLP)** — Intelligent PDF resume parser, scorer, and career recommendation engine powered by Python, spaCy NLP, Streamlit, and MySQL.
+
+<p align="center">
+  <a href="https://github.com/NobleSingh/StockPulse-Prophet">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NobleSingh&repo=StockPulse-Prophet&theme=tokyonight&hide_border=true" alt="StockPulse-Prophet" />
+  </a>
+  <a href="https://github.com/NobleSingh/ShopCraft-Storefront">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NobleSingh&repo=ShopCraft-Storefront&theme=tokyonight&hide_border=true" alt="ShopCraft-Storefront" />
+  </a>
+  <a href="https://github.com/NobleSingh/PageVault-Library">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NobleSingh&repo=PageVault-Library&theme=tokyonight&hide_border=true" alt="PageVault-Library" />
+  </a>
+  <a href="https://github.com/NobleSingh/ClinNutri-AI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NobleSingh&repo=ClinNutri-AI&theme=tokyonight&hide_border=true" alt="ClinNutri-AI" />
+  </a>
+  <a href="https://github.com/NobleSingh/ResumeIQ-NLP">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NobleSingh&repo=ResumeIQ-NLP&theme=tokyonight&hide_border=true" alt="ResumeIQ-NLP" />
+  </a>
+</p>
+
 ### 🛠️ Tech Stack & Monograms
 
 <p align="left">
@@ -38,6 +64,9 @@ A curious engineer who loves turning messy data into clean insights, speaking on
 ### 📫 How to reach me?
 
 <p align="left">
+  <a href="https://www.noblesingh.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-noblesingh.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/noble-singh-6248aa295" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -48,6 +77,8 @@ A curious engineer who loves turning messy data into clean insights, speaking on
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
+
+🌐 **Portfolio:** [https://www.noblesingh.com/](https://www.noblesingh.com/)
 
 You can ask me anything (within reason). I am looking forward to absorb knowledge🧠, gain experience 🏭, collaborate🤝 and build amazing products 🏭 for the world🌍!
 
